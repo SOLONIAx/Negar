@@ -1,0 +1,172 @@
+﻿Negar   /   2.6.0
+Windows 10 or 11, .NET Framework 4.8 or later
+
+GET STARTED
+Extract the ZIP and open Negar.exe. A fresh library starts in preview mode.
+No account, system font installation or administrator access is required.
+
+UPGRADING
+If the old app starts at sign-in, turn that option off in the old copy or
+disable its entry in Windows Startup Apps. Exit the old app from its tray
+menu. Closing the window alone keeps the tray process running.
+
+Negar 2.6 opens your existing 2.x library directly. If no library exists
+in the current location, Negar copies the latest compatible local
+library, including saved image files, playlists, favorites and preferences.
+The original stays intact. A library already saved in the new folder wins.
+Allow free space for this copy. Previously enabled rotation can resume.
+To start the new copy with Windows, open Settings, choose App & sources,
+then enable Start at sign-in and save.
+
+BROWSE AND PLAY
+1. Select a theme or combine themes with Theme mix. Next photo browses
+   without applying. Use the recent thumbnails to revisit earlier photos.
+2. Select Set wallpaper for a single change. Start begins rotation from the
+   selected theme or collection every two hours by default. Pause holds your current desktop.
+3. Save a photo with its heart. Favorites shows all saved photos, newest
+   first. Scroll and select a thumbnail, then Preview or Set wallpaper.
+   The heart removes a favorite. Play favorites starts a rotation.
+4. On Home or in Favorites or Gallery, select Add to playlist.
+   Pick a playlist and click Add photo, or create one with a new name.
+5. Open Gallery to see your collections. Choose Create
+   playlist or select a name on the left. Click Add photos, select several
+   thumbnails across collections, then confirm the number to add.
+   Import photos copies local JPG or PNG files into your library. Cancel
+   discards the playlist selection but keeps files already imported.
+6. Select a thumbnail and click Remove from playlist to take it out.
+   Undo restores the last removal. Your favorites and originals stay safe.
+   Preview opens the photo on Home. Play playlist starts rotation now.
+7. Close the window to keep the tray icon. Double-click to reopen. Right-
+   click to access the library, settings, playback controls and Exit.
+
+SETTINGS
+Wallpaper controls Fill and Fit. Rotation sets the interval from 1 to
+10,080 minutes. App & sources controls sign-in startup and offline mode.
+Click Every 2 hours on the home screen for presets, including 30 and 50
+minutes, or Custom to enter a value in Settings. A different interval
+restarts an active countdown. Paused rotation stays paused.
+
+In Settings, open Adjustments. Brightness, contrast, saturation
+and warmth update the sample immediately. Cancel discards your edits.
+Reset to neutral sets all four to zero. Save settings remembers edits only for
+this photo. New pictures start neutral. Returning to an edited picture
+restores its colors, including in rotation. Older global edits apply to
+the last preview only. Click Set wallpaper on the home screen
+to update the current desktop now. Originals and thumbnails stay intact.
+
+Restore defaults resets all photo adjustments and preferences, turns
+off sign-in startup for this copy, pauses rotation, resets Theme mix and
+selects Discover, Fill and two hours. Confirm, then choose Save settings.
+Cancel discards the reset. Photos, history, favorites, playlists and
+your current desktop are preserved.
+
+DISCOVERY AND OFFLINE USE
+Discover draws from all built-in themes, including Neon and Moments.
+Theme mix limits rotation to the subjects you select. Moments features
+cars, everyday objects and still life. All 14 included Moments photos are at least
+4K and work offline. Existing playlists named Moments become Moments (personal).
+
+Every theme can fetch a new picture in the background while you browse.
+Use Next photo or let rotation advance to see new results when ready.
+Favorites and personal playlists stay limited to your own selections.
+The sidebar reports an outage after at least 15 seconds without Internet
+access according to Windows. Slow downloads do not trigger this notice.
+Use saved photos only turns off downloads. Included photos still work.
+
+Neon mixes cyberpunk, anime-style scenery and game worlds. Select Neon
+on the home screen and use Next photo or Start rotation. Its 5K scenes
+work offline. Additional Wallhaven scenes depend on service availability.
+Landscapes includes mountains and forests. Both remain available separately
+in Theme mix. Find your named playlists in Gallery.
+If you already had a playlist named Neon, look for Neon (personal).
+
+DISPLAY AND QUALITY
+Fill covers each screen with the smallest centered crop that preserves
+proportions. Fit keeps the complete photo with soft margins. The frosted
+home background is a preview effect only. The app creates a native-size
+bitmap per resolution. Each photo must be at least as wide and as tall as
+every display after orientation. Small photos are never enlarged. Without
+a qualifying photo your current desktop stays in place.
+
+Gallery includes Favorites, Recent, Imports and every playlist.
+Favorites opens its own liked-only browser. Automatic themes prefer
+quieter areas behind icons on the left. Original files stay unchanged.
+Night checks subject and brightness. If no suitable new photo is available,
+try another theme or a saved playlist. Manual previews can always be set
+with Set wallpaper when they meet the screen dimensions.
+
+PRIVACY AND STORAGE
+No telemetry. Online themes contact Wallhaven, Wikimedia Commons and NASA
+as needed. Wallhaven uses community SFW labels, which can be imperfect.
+Use local playlists for complete control. Internet access is needed for new
+online photos. 24 photos are embedded. Provider outages can limit
+the selection. Click the source below a photo for credits and usage terms.
+
+Settings and image copies live in %LOCALAPPDATA%\Negar. Favorites,
+playlist members, the current photo and ten recent photos are kept outside
+the 250 MiB automatic cache budget. Saved collections can grow over time.
+Imports are copies. Removing an item leaves your source files alone.
+Supported images are 8-bit JPEG and PNG up to 24 MiB, 36 megapixels and
+12,000 pixels per edge. A photo must be at least 64 pixels on each side.
+
+Before moving the app, turn off Start at sign-in, exit, then enable it from
+the new location if desired. To remove the app, disable startup, exit, set
+another Windows background and delete the app folder. Delete the local data
+folder only if you also want to erase saved images, playlists and settings.
+
+STARTER PHOTOS   /   CC0 1.0
+Mountain Lake Sunset by 420 Photography
+https://commons.wikimedia.org/wiki/File:Mountain_Lake_Sunset.jpg
+Hong Kong skyscrapers in a night of typhoon by Wilfredor
+https://commons.wikimedia.org/wiki/File:Hong_Kong_skyscrapers_in_a_night_of_typhoon.jpg
+Aurora Iceland by Sean O Riordan
+https://commons.wikimedia.org/wiki/File:Aurora_Iceland.jpg
+Yellow vintage car by John-Mark Kuznietsov
+https://commons.wikimedia.org/wiki/File:Yellow_vintage_car_(Unsplash).jpg
+Vintage camera and flowers by Anthony Delanoix
+https://commons.wikimedia.org/wiki/File:Vintage_camera_and_flowers_(Unsplash).jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+
+ADDITIONAL PHOTOS   /   CC0 AND NASA
+The Commons images below are CC0. Some are 1920-pixel renditions.
+NASA photographs appear with credit. No agency endorsement is implied.
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+Bicycle with a flower box by ORNELLA BINNI (CC0)
+https://commons.wikimedia.org/wiki/File:Bicycle_with_a_flower_box_%28Unsplash%29.jpg
+Coffee and vintage photos by Annie Spratt (CC0)
+https://commons.wikimedia.org/wiki/File:Coffee_and_vintage_photos_%28Unsplash%29.jpg
+Number three by Nadine Shaabana (CC0)
+https://commons.wikimedia.org/wiki/File:White_sneakers_on_asphalt_%28Unsplash%29.jpg
+Chrome steering wheel by Dahan Remy (CC0)
+https://commons.wikimedia.org/wiki/File:Vintage_steering_wheel_%28Unsplash%29.jpg
+Breakfast and a book by THE 5TH (CC0)
+https://commons.wikimedia.org/wiki/File:Relaxing_Breakfast_%28Unsplash%29.jpg
+White vintage car by bady qb (CC0)
+https://commons.wikimedia.org/wiki/File:White_vintage_car_%28Unsplash%29.jpg
+Marble desk by Pineapple Supply Co. (CC0)
+https://commons.wikimedia.org/wiki/File:Marble_work_desk_%28Unsplash%29.jpg
+Coffee break by Javier Molina (CC0)
+https://commons.wikimedia.org/wiki/File:Coffee_cup_%28Unsplash%29.jpg
+Houston sneakers by Ayo Ogunseinde (CC0)
+https://commons.wikimedia.org/wiki/File:Houston_sneakers_%28Unsplash%29.jpg
+The old racer by Clem Onojeghuo (CC0)
+https://commons.wikimedia.org/wiki/File:The_Old_racer_%28Unsplash%29.jpg
+An apple at the window by Expedition 38 crew (NASA)
+https://images.nasa.gov/details-iss038e029073
+A drop of coffee in orbit by Scott Kelly (NASA)
+https://images.nasa.gov/details-iss043e128432
+Rain over Holma marina by W.carter (CC0)
+https://commons.wikimedia.org/wiki/File:Rain_over_Holma_marina.jpg
+El Guamache Bay, Margarita island by Wilfredo Rodríguez (Wilfredor) (CC0)
+https://commons.wikimedia.org/wiki/File:El_Guamache_Bay%2C_Margarita_island.jpg
+Spruce forest at Holma by W.carter (CC0)
+https://commons.wikimedia.org/wiki/File:Spruce_forest_at_Holma.jpg
+Place du Tertre, Paris by Pierre Blaché from Paris, France (CC0)
+https://commons.wikimedia.org/wiki/File:Restaurants%2C_Place_du_Tertre%2C_Paris_30_September_2019.jpg
+San Juan Valley by Wilfredo Rodríguez (Wilfredor) (CC0)
+https://commons.wikimedia.org/wiki/File:San_Juan_Valley.jpg
+The archaeological site, and the bay of Komos by Jebulon (CC0)
+https://commons.wikimedia.org/wiki/File:Komos_site_baie_Cr%C3%A8te.jpg
+Hald Sø, Denmark by Jebulon (CC0)
+https://commons.wikimedia.org/wiki/File:Trees_along_the_Hald_S%C3%B8_Viborg_Commune_Danemark.jpg
