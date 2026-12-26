@@ -37,3 +37,6 @@ Previous.xml
 /Previews*/
 .vscode/
 .idea/
+
+# Public product preview from a test library
+!/docs/moments.png
